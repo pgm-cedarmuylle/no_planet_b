@@ -75,53 +75,57 @@ h3 {
 .page-title {
     color: hsl(256, 15%, 28%);
     background-color: hsl(186, 96%, 43%);
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: space-between;
     text-align: center;
     font-size: x-large;
     padding: 1.5rem 0;
 }
 
 @media (min-width: 1000px) {
-    .page-title > section {
-        text-align: left;
-        float: right;
-        width: 15rem;
+    .page-title {
+        flex-direction: row;
+        justify-content: flex-start;
+        align-items: center;
     }
-}
-
-.bottom-space {
-    padding-bottom: 12.5rem;
 }
 
 @media (min-width: 1000px) {
-    .bottom-space {
-        padding-bottom: 0;
+    .page-title > section {
+        font-size: xx-large;
+        position: relative;
+        left: -6rem;
+        text-align: left;
+        margin-right: 6rem;
+        width: 18rem;
     }
 }
 
-.page-title > h1 {
+.page-title h1 {
     line-height: 4rem;
-    margin: 1rem;
+    margin: 1rem 0;
 }
 
-.page-title > p {
+.page-title p {
     text-transform: uppercase;
 }
 
 .polar-bear {
-    height: 12rem;
-    width: auto;
-    margin: 2rem;
-    position: absolute;
-    translate: -80px;
+    width: 20rem;
+    height: auto;
+    position: relative;
+    left: -3rem;
+    top: 3rem;
 }
 
 @media (min-width: 1000px) {
     .polar-bear {
-        width: 40rem;
+        width: 50rem;
         height: auto;
         position: relative;
-        left: -5rem;
-        top: 3rem; 
+        left: -4rem;
+        top: 5rem;
     }
 }
 
