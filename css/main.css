@@ -14,7 +14,7 @@ header {
         display: flex;
         justify-content: space-between;
         align-items: center;
-        padding: 1rem 3rem;
+        padding: 1rem 5rem;
     }
 }
 
@@ -80,8 +80,22 @@ h3 {
     padding: 1.5rem 0;
 }
 
+@media (min-width: 1000px) {
+    .page-title > section {
+        text-align: left;
+        float: right;
+        width: 15rem;
+    }
+}
+
 .bottom-space {
     padding-bottom: 12.5rem;
+}
+
+@media (min-width: 1000px) {
+    .bottom-space {
+        padding-bottom: 0;
+    }
 }
 
 .page-title > h1 {
@@ -99,6 +113,16 @@ h3 {
     margin: 2rem;
     position: absolute;
     translate: -80px;
+}
+
+@media (min-width: 1000px) {
+    .polar-bear {
+        width: 40rem;
+        height: auto;
+        position: relative;
+        left: -5rem;
+        top: 5rem;
+    }
 }
 
 .intro {
