@@ -85,7 +85,7 @@ h3 {
 }
 
 @media (min-width: 1000px) {
-    .page-title {
+    .page-title.dynamic {
         flex-direction: row;
         justify-content: flex-start;
         align-items: center;
@@ -93,7 +93,7 @@ h3 {
 }
 
 @media (min-width: 1000px) {
-    .page-title > section {
+    .page-title.dynamic > section {
         font-size: xx-large;
         position: relative;
         left: -6rem;
@@ -353,23 +353,38 @@ section.copyrights {
 .cards {
     padding: 2rem;
     background-color: hsl(0, 0%, 87%);
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1.5rem;
 }
+
+@media (min-width: 950px) {
+    .cards {
+        padding: 5rem 3rem;
+    }
+}
+
 
 .card {
     background-color: white;
     color: hsl(256, 15%, 28%);
     border-radius: 15px;
-    margin-bottom: 2rem;
     box-shadow: 0 0 0.5rem gray;
+    max-width: 22rem;
+    position: relative;
 }
 
 .card > img {
     border-radius: 15px 15px 0 0;
+    height: 15rem;
+    width: 25rem;
+    object-fit: cover;
 }
 
 p.new {
     position: absolute;
-    right: 3rem;
+    right: 2rem;
     translate: 0 -1rem;
     background-color: hsl(11, 99%, 59%);
     color: white;
