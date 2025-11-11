@@ -69,7 +69,8 @@ nav > .btn-style.current {
 
 h3 {
     font-weight: 300;
-    padding: 1rem 0;
+    margin: 2rem 0 1rem 0;
+    font-size: larger;
 }
 
 .page-title {
@@ -132,26 +133,70 @@ h3 {
 .intro {
     color: hsl(256, 15%, 28%);
     text-align: center;
-    padding: 4rem 1rem 0 1rem;
+    margin: 4rem auto 2rem auto;
+    max-width: 30rem;
+}
+
+@media (min-width: 1000px) {
+    .intro {
+        margin-top: 6rem;
+    }
 }
 
 .intro > p {
-    margin: 1rem;
+    margin: 1rem 2.5rem;
 }
 
-.intro > img {
-    margin: 2rem auto;
-    height: 12rem;
+@media (min-width: 1000px) {
+    .article-div {
+        display: flex;
+        justify-content: right;
+        align-items: center;
+    }
+}
+
+
+.article-div > img {
+    margin: auto;
+    min-height: 12rem;
     width: auto;
 }
 
+@media (min-width: 1000px) {
+    .article-div > img {
+        height: auto;
+        max-width: 20rem;
+        margin: auto 0 auto auto;
+    }
+}
+
+
 .articles {
     color: hsl(256, 15%, 28%);
-    padding: 2rem;
+    margin: 2rem;
+}
+
+@media (min-width: 750px) {
+    .articles {
+        max-width: 80vw;
+        margin: 2rem auto;
+    }
+}
+
+@media (min-width: 1000px) {
+    .articles {
+        flex: 0 0 50%;
+        margin: 4rem;
+    }
 }
 
 .articles > article > h3 {
     text-decoration: underline;
+    margin: 0;
+}
+
+.articles > article > p {
+    margin: 1rem 0 2rem 0;
 }
 
 .orange-quote {
@@ -211,15 +256,14 @@ section.footer-content {
     margin: 0.5rem 1rem ;
 }
 
-.footer-content h3 {
-    font-size: x-large;
-}
-
 .sitemap > a {
     display: block;
     margin-bottom: 1rem;
 }
 
+.socials > h3 {
+    margin-top: 1rem;
+}
 
 @media (min-width: 1000px) {
     article.socials {
