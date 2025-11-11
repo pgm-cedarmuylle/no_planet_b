@@ -206,17 +206,45 @@ h3 {
     padding: 2rem;
 }
 
-.orange-quote img {
-    width: 40%;
-    height: 40%;
-    border: 6px solid hsl(11, 99%, 59%);
-    outline: 3px solid white;
-    border-radius: 50%;
-    margin: 2rem auto;
+@media (min-width: 1000px) {
+    .orange-quote {
+        padding: 2rem 10rem;
+    }
 }
 
 .orange-quote h2 {
     font-size: xx-large;
+    margin-bottom: 2rem;
+}
+
+@media (min-width: 1000px) {
+    .orange-quote h2 {
+        text-align: left;
+    }
+} 
+
+.quote-credit img {
+    width: 8rem;
+    height: 8rem;
+    border: 6px solid hsl(11, 99%, 59%);
+    outline: 3px solid white;
+    border-radius: 50%;
+    margin: 0 auto 1rem auto;
+}
+
+@media (min-width: 1000px) {
+    .quote-content {
+        display: flex;
+        justify-content: center;
+        margin-top: 1rem;
+        gap: 2rem;
+    }
+}
+
+@media (min-width: 1000px) {
+    .quote-credit {
+        flex: 0 0 auto;
+    }
 }
 
 blockquote {
@@ -224,7 +252,37 @@ blockquote {
     background-color: white;
     padding: 1rem;
     border-radius: 10px;
+    position: relative;
     margin-top: 2rem;
+}
+
+@media (min-width: 1000px) {
+    blockquote {
+        margin-top: 0;
+        margin-left: 2rem;
+        max-width: 50rem;
+    }
+}
+
+blockquote::before {
+	content: '';
+	position: absolute;
+	width: 0;
+	height: 0;
+    left: 50%;
+    transform: translate(-50%, 0);
+	bottom: 100%;
+	border: 1rem solid transparent;
+    border-bottom-color: #fff;
+}
+
+@media (min-width: 1000px) {
+    blockquote::before {
+        left: -30px;
+        right: 100%;
+        bottom: 75%;
+        transform: rotate(-90deg);
+    }
 }
 
 section.footer-content {
