@@ -435,13 +435,40 @@ time.timestamp > img {
 }
 
 article.science {
-    padding: 3rem 1rem;
+    padding: 3rem 1.5rem;
     color: hsl(256, 15%, 28%);
+}
+
+@media (min-width: 1000px) {
+    article.science {
+        display: flex;
+        justify-content: center;
+        padding: 3rem 0;
+    }
 }
 
 article.science > h2 {
     font-size: x-large;
     margin-bottom: 1rem;
+    min-width: 15rem;
+}
+
+@media (min-width: 1000px) {
+    article.science > h2 {
+        margin-left: 4rem;
+        font-size: xx-large;
+    }
+}
+
+article.science > p {
+    max-width: 45rem;
+}
+
+@media (min-width: 1000px) {
+    article.science > p {
+        margin: 0 4rem;
+        flex-basis: 70%;
+    }
 }
 
 .gray-background {
@@ -449,7 +476,7 @@ article.science > h2 {
 }
 
 @media (min-width: 1000px) {
-    .gray-background {
+    section.gray-background {
         background-color: white;
     }
 }
