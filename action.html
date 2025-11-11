@@ -34,8 +34,8 @@
             <h1>Take Action</h1>
         </section>
 
-        <section class="gray-background">
-            <article id="join-movement">
+        <section class="gray-background flex-container">
+            <article class="join-movement">
                 <h2>Join the movement</h2>
                 <p>
                     The climate crisis demands immediate action, and every voice matters. There is no Planet B - this is our only home, and we must protect it together. Join thousands of activists, scientists, and concerned citizens who refuse to stand by while our planet burns. By signing up, you'll receive urgent updates on climate action, exclusive event invitations, and practical steps you can take to make a real difference. Your commitment today could be the tipping point for tomorrow's solutions. Don't wait for change - be the change our planet desperately needs.
@@ -44,19 +44,21 @@
             
             <form>
                 <label class="block" for="voornaam">Voornaam</label>
-                <input class="centered" type="text" name="voornaam" required>
+                <input class="centered" type="text" id="voornaam" required>
 
                 <label class="block" for="naam">Naam</label>
-                <input class="centered" type="text" name="naam" required>
+                <input class="centered" type="text" id="naam" required>
 
                 <label class="block" for="email">E-mail adres</label>
-                <input class="centered" type="email" name="email" required>
+                <input class="centered" type="email" id="email" required>
 
                 <label class="block" for="opmerking">Opmerking</label>
-                <textarea class="centered" name="opmerking" rows="5" cols="40"></textarea>
+                <textarea class="centered" id="opmerking" rows="5" cols="40"></textarea>
 
-                <input class="float-left" type="checkbox" name="nieuwsbrief" value="yes" >
-                <label class="newsletter" for="nieuwsbrief">Ja, ik wil graag de nieuwsbrief ontvangen.</label>
+                <div class="checkbox-container">
+                    <input class="checkbox" type="checkbox" id="nieuwsbrief" value="yes" >
+                    <label class="newsletter" for="nieuwsbrief">Ja, ik wil graag de nieuwsbrief ontvangen.</label>
+                </div>
 
                 <input class="block submit-btn" type="submit" value="Versturen" >
 
