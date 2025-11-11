@@ -288,15 +288,24 @@ blockquote::before {
 section.footer-content {
     background-color: hsl(256, 15%, 28%);
     color: white;
-    padding: 1rem;
+    padding: 3rem 2rem;
     display:flex;
+    flex-wrap: wrap;
     flex-direction: column;
 }
 
 @media (min-width: 750px) {
     section.footer-content {
         flex-direction: row;
+        padding: 3rem 5rem;
         justify-content: space-between;
+    }
+}
+
+@media (min-width: 1000px) {
+    section.footer-content {
+        gap: 10rem;
+        justify-content: space-around;
     }
 }
 
@@ -304,14 +313,13 @@ section.footer-content {
     div.flex-container {
         display: flex;
         gap: 6rem;
-        padding: 1rem 3rem;
         justify-content: space-evenly;
     }
 }
 
 .footer-content article {
-    width: 15rem;
-    margin: 0.5rem 1rem ;
+    max-width: 15rem;
+    margin-bottom: 2rem;
 }
 
 .sitemap > a {
@@ -319,15 +327,15 @@ section.footer-content {
     margin-bottom: 1rem;
 }
 
-.socials > h3 {
-    margin-top: 1rem;
+.footer-content h3 {
+    margin-top: 0rem;
 }
 
-@media (min-width: 1000px) {
-    article.socials {
-        margin-right: 2rem;
-    }
+article.socials {
+    min-width: max-content;
+    margin: 0;
 }
+
 
 .socials img{
     display: inline-block;
@@ -440,22 +448,53 @@ article.science > h2 {
     background-color: hsl(0, 0%, 87%);
 }
 
-#join-movement {
+@media (min-width: 1000px) {
+    .gray-background {
+        background-color: white;
+    }
+}
+
+@media (min-width: 1000px) {
+    section.flex-container {
+        display: flex;
+        align-items: flex-start;
+        padding-top: 2rem;
+    }
+}
+
+.join-movement {
     padding: 2rem;
+    max-width: 40rem;
+    margin: 0 auto;
 }
 
-#join-movement > h2 {
+@media (min-width: 1000px) {
+    .join-movement {
+        max-width: 25rem;
+        margin-right: 0;
+    }
+}
+
+.join-movement > h2 {
     font-size: xx-large;
-    margin-bottom: 1rem;
+    margin-bottom: 0.5rem;
 }
 
-#join-movement > p {
+.join-movement > p {
     font-weight: 300;
 }
 
 form {
     padding: 2rem;
     padding-top: 0;
+    margin: auto;
+    max-width: 40rem;
+}
+
+@media (min-width: 1000px) {
+    form {
+        flex: 1 0 75%;
+    }
 }
 
 label {
@@ -473,7 +512,7 @@ label.newsletter {
 
 input.centered,
 textarea.centered {
-    width: 80vw;
+    width: 100%;
     display: inline-block;
     margin: 0.3rem auto 1.2rem auto;
     border-width: 1px;
@@ -481,25 +520,29 @@ textarea.centered {
 }
 
 input.centered {
-    height: 2rem;
+    height: 2.5rem;
 }
 
 textarea.centered {
-    height: 10rem;
+    height: 12rem;
 }
 
-input.float-left {
-    float: left;
-    margin: 0.3rem;
-    margin-top: 1rem;
+form .checkbox-container {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+input.checkbox {
+    flex-shrink: 0;
     width: 1.2rem;
     height: 1.2rem;
     border-width: 4px;
 }
 
 .submit-btn {
-    margin-top: 1rem;
-    padding: 0.5rem 1rem;
+    margin-top: 2rem;
+    padding: 1rem 1.5rem;
     color: hsl(256, 15%, 28%);
     background-color: hsl(186, 96%, 43%);
     border-radius: 0.2rem;
